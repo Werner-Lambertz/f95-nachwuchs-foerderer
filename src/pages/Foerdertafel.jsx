@@ -19,6 +19,13 @@ const PLATIN_SPONSOREN = [
     logoBg: 'bg-pitch-black',
     beschreibung: 'Platin-Spender des Fördervereins.',
   },
+  {
+    name: 'Die Toten Hosen',
+    logo: 'https://base44.app/api/apps/6a21b8605426a2a9bf55a069/files/mp/public/6a21b8605426a2a9bf55a069/9270b076bf78cdb7c91f6f2651f00a83_dth-logo.png',
+    url: 'https://www.dth.de',
+    logoBg: 'bg-white',
+    beschreibung: 'Platin-Spender des Fördervereins.',
+  },
 ];
 
 export default function Foerdertafel() {
