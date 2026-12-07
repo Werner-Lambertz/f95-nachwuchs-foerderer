@@ -31,6 +31,7 @@ const PLATIN_SPONSOREN = [
 export default function Foerdertafel() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-80px' });
+  const sponsoren = [...PLATIN_SPONSOREN].sort((a, b) => a.name.localeCompare(b.name, 'de'));
 
   return (
     <div className="min-h-screen bg-pitch-black">
@@ -73,7 +74,7 @@ export default function Foerdertafel() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
-            {PLATIN_SPONSOREN.map((sponsor, i) => (
+            {sponsoren.map((sponsor, i) => (
               <motion.a
                 key={sponsor.name}
                 href={sponsor.url}
